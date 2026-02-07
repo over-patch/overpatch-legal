@@ -17,7 +17,7 @@
 │   └── privacy_en.html       # Privacy Policy (English)
 ├── juggler/                  # アプリ: juggler
 │   ├── ...
-└── slitherlink/              # アプリ: slitherlink
+└── looplogic/                # アプリ: Loop Logic
     └── ...
 ```
 
@@ -58,8 +58,8 @@ GitHub Pagesとして公開された場合、各ページのURLは以下の形�
 - [プライバシーポリシー (日本語)](https://over-patch.github.io/overpatch-legal/juggler/privacy_ja.html)
 - [Privacy Policy (English)](https://over-patch.github.io/overpatch-legal/juggler/privacy_en.html)
 
-### Slitherlink
-- [利用規約 (日本語)](https://over-patch.github.io/overpatch-legal/slitherlink/terms_ja.html)
-- [Terms of Service (English)](https://over-patch.github.io/overpatch-legal/slitherlink/terms_en.html)
-- [プライバシーポリシー (日本語)](https://over-patch.github.io/overpatch-legal/slitherlink/privacy_ja.html)
-- [Privacy Policy (English)](https://over-patch.github.io/overpatch-legal/slitherlink/privacy_en.html)
+### Loop Logic
+- [利用規約 (日本語)](https://over-patch.github.io/overpatch-legal/looplogic/terms_ja.html)
+- [Terms of Service (English)](https://over-patch.github.io/overpatch-legal/looplogic/terms_en.html)
+- [プライバシーポリシー (日本語)](https://over-patch.github.io/overpatch-legal/looplogic/privacy_ja.html)
+- [Privacy Policy (English)](https://over-patch.github.io/overpatch-legal/looplogic/privacy_en.html)
